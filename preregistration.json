@@ -1,0 +1,194 @@
+{
+  "project": "ModelEvidence",
+  "manifest_version": "1.0",
+  "preregistered_at": "2026-12-29T05:33:32.632337+00:00",
+  "selection_method": "Top 10 public models returned by the Hugging Face public model API per pipeline_tag, sorted by downloads descending, as observed in one collection pass. Immutable revision SHA values are recorded before evidence assessment.",
+  "strata": [
+    "text-generation",
+    "image-text-to-text",
+    "sentence-similarity"
+  ],
+  "models": [
+    {
+      "id": "openai-community/gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "revision": "9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen3-14B",
+      "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen3-4B-Instruct-2507",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "revision": "ab8d7bd81d03117501e4da60cccdff4c80f0eea0",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+      "revision": "05bdadeeeab4678c065cf425ba7368c56f5dd224",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-9B-GGUF",
+      "revision": "abdd624b12ebf020b767fff532ff44fe552b28c3",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "facebook/opt-125m",
+      "revision": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+      "stratum": "text-generation",
+      "source_pipeline_tag": "text-generation"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "revision": "b068eeccbecff93347583944ec4d42bca763b8ce",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "revision": "15a106ab34b68be0f4198355b9292c4d92fa9a3b",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "revision": "bcecd41730a26cb047d276ed1597d60eeeff0214",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
+      "revision": "f5d175de2cf7f720d45d6064019a81fcf056e986",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "microsoft/Florence-2-base",
+      "revision": "5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "revision": "5b8788d17dd22efd7ba0b78c05ac2d02ce35a121",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+      "revision": "c3e6af47c7b11706ce9e81bf93044468c696c2aa",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "revision": "84855a7747bf49911a06f27a81c275270bfaa2cb",
+      "stratum": "image-text-to-text",
+      "source_pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "Alibaba-NLP/gte-multilingual-base",
+      "revision": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "nomic-ai/nomic-embed-text-v1.5",
+      "revision": "e9b6763023c676ca8431644204f50c2b100d9aab",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
+      "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    },
+    {
+      "id": "intfloat/multilingual-e5-base",
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "stratum": "sentence-similarity",
+      "source_pipeline_tag": "sentence-similarity"
+    }
+  ],
+  "source": "https://huggingface.co/docs/hub/en/model-cards and https://huggingface.co/api/models"
+}

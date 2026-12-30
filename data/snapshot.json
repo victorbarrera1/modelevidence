@@ -1,0 +1,4971 @@
+{
+  "schema_version": "1.0",
+  "manifest": {
+    "project": "ModelEvidence",
+    "manifest_version": "1.0",
+    "preregistered_at": "2026-12-29T05:33:32.632337+00:00",
+    "selection_method": "Top 10 public models returned by the Hugging Face public model API per pipeline_tag, sorted by downloads descending, as observed in one collection pass. Immutable revision SHA values are recorded before evidence assessment.",
+    "strata": [
+      "text-generation",
+      "image-text-to-text",
+      "sentence-similarity"
+    ],
+    "models": [
+      {
+        "id": "openai-community/gpt2",
+        "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3.2",
+        "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+        "revision": "9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "Qwen/Qwen3-14B",
+        "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "Qwen/Qwen3-4B-Instruct-2507",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+        "revision": "ab8d7bd81d03117501e4da60cccdff4c80f0eea0",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+        "revision": "05bdadeeeab4678c065cf425ba7368c56f5dd224",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "ornith-ai/Ornith-1.5-9B-GGUF",
+        "revision": "abdd624b12ebf020b767fff532ff44fe552b28c3",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "facebook/opt-125m",
+        "revision": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+        "stratum": "text-generation",
+        "source_pipeline_tag": "text-generation"
+      },
+      {
+        "id": "unsloth/Qwen4-35B-A3B-GGUF",
+        "revision": "b068eeccbecff93347583944ec4d42bca763b8ce",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "15a106ab34b68be0f4198355b9292c4d92fa9a3b",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "revision": "bcecd41730a26cb047d276ed1597d60eeeff0214",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
+        "revision": "f5d175de2cf7f720d45d6064019a81fcf056e986",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "microsoft/Florence-2-base",
+        "revision": "5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "unsloth/Inkling-2-Mini-GGUF",
+        "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "revision": "5b8788d17dd22efd7ba0b78c05ac2d02ce35a121",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+        "revision": "c3e6af47c7b11706ce9e81bf93044468c696c2aa",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "revision": "84855a7747bf49911a06f27a81c275270bfaa2cb",
+        "stratum": "image-text-to-text",
+        "source_pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "BAAI/bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "Alibaba-NLP/gte-multilingual-base",
+        "revision": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "sentence-transformers/all-mpnet-base-v2",
+        "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "intfloat/multilingual-e5-small",
+        "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+        "revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "nomic-ai/nomic-embed-text-v1.5",
+        "revision": "e9b6763023c676ca8431644204f50c2b100d9aab",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
+        "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      },
+      {
+        "id": "intfloat/multilingual-e5-base",
+        "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+        "stratum": "sentence-similarity",
+        "source_pipeline_tag": "sentence-similarity"
+      }
+    ],
+    "source": "https://huggingface.co/docs/hub/en/model-cards and https://huggingface.co/api/models"
+  },
+  "collected_at": "2026-12-29T05:34:53.601291+00:00",
+  "records": [
+    {
+      "id": "openai-community/gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/openai-community/gpt2/tree/607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "mit",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": "en",
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "pytorch",
+            "tf",
+            "jax",
+            "tflite",
+            "rust",
+            "onnx",
+            "safetensors",
+            "gpt2",
+            "text-generation",
+            "exbert",
+            "en",
+            "doi:10.57967/hf/0039",
+            "license:mit",
+            "text-generation-inference",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "intended_use": {
+          "status": "declared",
+          "value": "Model description",
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "declared",
+          "value": "Limitations",
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "declared",
+          "value": "Training data",
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Evaluation",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "openai-community/gpt2",
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 25868547,
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 3822,
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2024-02-19T10:57:45.000Z",
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 8092,
+      "collection_status": "ok"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/tree/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "mit",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": [
+            "deepseek-ai/DeepSeek-V3.2-Exp-Base"
+          ],
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "safetensors",
+            "deepseek_v32",
+            "text-generation",
+            "base_model:deepseek-ai/DeepSeek-V3.2-Exp-Base",
+            "base_model:finetune:deepseek-ai/DeepSeek-V3.2-Exp-Base",
+            "license:mit",
+            "eval-results",
+            "endpoints_compatible",
+            "fp8",
+            "deploy:sagemaker",
+            "region:us"
+          ],
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "deepseek-ai/DeepSeek-V3.2",
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 13126426,
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1546,
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2025-12-01T11:04:59.000Z",
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+        }
+      },
+      "relations": [
+        {
+          "source": "deepseek-ai/DeepSeek-V3.2",
+          "target": "deepseek-ai/DeepSeek-V3.2-Exp-Base",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 7361,
+      "collection_status": "ok"
+    },
+    {
+      "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "revision": "9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF/tree/9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "en"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": "ego-ai/Gemma-4-31B-Persona-Voice",
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "gguf",
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "llama.cpp",
+            "gemma4",
+            "voice",
+            "speech-to-speech",
+            "voice-agent",
+            "phone-call",
+            "conversational",
+            "humanlike",
+            "character",
+            "roleplay",
+            "livekit",
+            "text-generation",
+            "en",
+            "base_model:ego-ai/Gemma-4-31B-Persona-Voice",
+            "base_model:quantized:ego-ai/Gemma-4-31B-Persona-Voice",
+            "license:apache-2.0",
+            "endpoints_compatible",
+            "region:us",
+            "imatrix"
+          ],
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        },
+        "intended_use": {
+          "status": "declared",
+          "value": "How to use",
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Results",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2",
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 10764493,
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 538,
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-12-11T16:13:18.000Z",
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@9791d4282fa7ccd5ef5b24818fbcf7b20f8c50e2"
+        }
+      },
+      "relations": [
+        {
+          "source": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+          "target": "ego-ai/Gemma-4-31B-Persona-Voice",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 14113,
+      "collection_status": "ok"
+    },
+    {
+      "id": "Qwen/Qwen3-14B",
+      "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/Qwen/Qwen3-14B/tree/40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": [
+            "Qwen/Qwen3-14B-Base"
+          ],
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "safetensors",
+            "qwen3",
+            "text-generation",
+            "conversational",
+            "arxiv:2309.00071",
+            "arxiv:2505.09388",
+            "base_model:Qwen/Qwen3-14B-Base",
+            "base_model:finetune:Qwen/Qwen3-14B-Base",
+            "license:apache-2.0",
+            "text-generation-inference",
+            "endpoints_compatible",
+            "deploy:sagemaker",
+            "deploy:azure",
+            "region:us"
+          ],
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "Qwen/Qwen3-14B",
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 10646319,
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 595,
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2025-07-26T03:49:23.000Z",
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@40c069824f4251a91eefaf281ebe4c544efd3e18"
+        }
+      },
+      "relations": [
+        {
+          "source": "Qwen/Qwen3-14B",
+          "target": "Qwen/Qwen3-14B-Base",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 16670,
+      "collection_status": "ok"
+    },
+    {
+      "id": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B/tree/c1899de289a04d12100db370d81485cdf75e47ca",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": [
+            "Qwen/Qwen3-0.6B-Base"
+          ],
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "safetensors",
+            "qwen3",
+            "text-generation",
+            "conversational",
+            "arxiv:2505.09388",
+            "base_model:Qwen/Qwen3-0.6B-Base",
+            "base_model:finetune:Qwen/Qwen3-0.6B-Base",
+            "license:apache-2.0",
+            "text-generation-inference",
+            "endpoints_compatible",
+            "deploy:sagemaker",
+            "deploy:azure",
+            "region:us"
+          ],
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "Qwen/Qwen3-0.6B",
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "c1899de289a04d12100db370d81485cdf75e47ca",
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 9241357,
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1903,
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2025-07-26T03:46:27.000Z",
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@c1899de289a04d12100db370d81485cdf75e47ca"
+        }
+      },
+      "relations": [
+        {
+          "source": "Qwen/Qwen3-0.6B",
+          "target": "Qwen/Qwen3-0.6B-Base",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 13965,
+      "collection_status": "ok"
+    },
+    {
+      "id": "Qwen/Qwen3-4B-Instruct-2507",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "safetensors",
+            "qwen3",
+            "text-generation",
+            "conversational",
+            "arxiv:2505.09388",
+            "license:apache-2.0",
+            "eval-results",
+            "text-generation-inference",
+            "endpoints_compatible",
+            "deploy:sagemaker",
+            "deploy:azure",
+            "region:us"
+          ],
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "Qwen/Qwen3-4B-Instruct-2507",
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 6990143,
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1125,
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2025-09-17T06:56:53.000Z",
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@cdbee75f17c01a7cc42f958dc650907174af0554"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 8168,
+      "collection_status": "ok"
+    },
+    {
+      "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "revision": "ab8d7bd81d03117501e4da60cccdff4c80f0eea0",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/tree/ab8d7bd81d03117501e4da60cccdff4c80f0eea0",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": [
+            "Qwen/Qwen3.8-27B"
+          ],
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "safetensors",
+            "gguf",
+            "qwen3.8",
+            "qwen3.5",
+            "heretic",
+            "abliterated",
+            "uncensored",
+            "roleplay",
+            "imatrix",
+            "text-generation",
+            "conversational",
+            "base_model:Qwen/Qwen3.8-27B",
+            "base_model:quantized:Qwen/Qwen3.8-27B",
+            "license:apache-2.0",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "declared",
+          "value": "Limitations",
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "ab8d7bd81d03117501e4da60cccdff4c80f0eea0",
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 6380222,
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1103,
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-09-20T13:42:25.000Z",
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@ab8d7bd81d03117501e4da60cccdff4c80f0eea0"
+        }
+      },
+      "relations": [
+        {
+          "source": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+          "target": "Qwen/Qwen3.8-27B",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 35167,
+      "collection_status": "ok"
+    },
+    {
+      "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+      "revision": "05bdadeeeab4678c065cf425ba7368c56f5dd224",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF/tree/05bdadeeeab4678c065cf425ba7368c56f5dd224",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "other",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "gguf",
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "turintech",
+            "artemis",
+            "nemotron",
+            "llama.cpp",
+            "quantized",
+            "vision",
+            "text-generation",
+            "base_model:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+            "base_model:quantized:nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+            "license:other",
+            "endpoints_compatible",
+            "region:us",
+            "imatrix",
+            "conversational"
+          ],
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Results",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "05bdadeeeab4678c065cf425ba7368c56f5dd224",
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 5785317,
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 26,
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-11-16T12:08:41.000Z",
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@05bdadeeeab4678c065cf425ba7368c56f5dd224"
+        }
+      },
+      "relations": [
+        {
+          "source": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+          "target": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 34035,
+      "collection_status": "ok"
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-9B-GGUF",
+      "revision": "abdd624b12ebf020b767fff532ff44fe552b28c3",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF/tree/abdd624b12ebf020b767fff532ff44fe552b28c3",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "mit",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "gguf",
+            "text-generation",
+            "license:mit",
+            "endpoints_compatible",
+            "region:us",
+            "conversational"
+          ],
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Benchmarks",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "ornith-ai/Ornith-1.5-9B-GGUF",
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "abdd624b12ebf020b767fff532ff44fe552b28c3",
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 5754621,
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 3525,
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-08-24T02:45:24.000Z",
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@abdd624b12ebf020b767fff532ff44fe552b28c3"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 26796,
+      "collection_status": "ok"
+    },
+    {
+      "id": "facebook/opt-125m",
+      "revision": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+      "stratum": "text-generation",
+      "url": "https://huggingface.co/facebook/opt-125m/tree/27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "other",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": "en",
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "text-generation",
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "pytorch",
+            "tf",
+            "jax",
+            "opt",
+            "text-generation",
+            "en",
+            "arxiv:2205.01068",
+            "arxiv:2005.14165",
+            "license:other",
+            "text-generation-inference",
+            "region:us"
+          ],
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        },
+        "intended_use": {
+          "status": "declared",
+          "value": "Model description",
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "declared",
+          "value": "Limitations",
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "declared",
+          "value": "Training data",
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "facebook/opt-125m",
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 5236098,
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 265,
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2023-09-15T13:10:03.000Z",
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@27dcfa74d334bc871f3234de431e71c6eeba5dd6"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 7099,
+      "collection_status": "ok"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "revision": "b068eeccbecff93347583944ec4d42bca763b8ce",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/b068eeccbecff93347583944ec4d42bca763b8ce",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": [
+            "Qwen/Qwen4-35B-A3B"
+          ],
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@b068eeccbecff93347583944ec4d42bca763b8ce"
+        },
+        "library_name": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "unsloth",
+            "qwen",
+            "qwen4_moe",
+            "image-text-to-text",
+            "base_model:Qwen/Qwen4-35B-A3B",
+            "base_model:quantized:Qwen/Qwen4-35B-A3B",
+            "license:apache-2.0",
+            "eval-results",
+            "endpoints_compatible",
+            "region:us",
+            "conversational"
+          ],
+          "source": "api@b068eeccbecff93347583944ec4d42bca763b8ce"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "unsloth/Qwen4-35B-A3B-GGUF",
+          "source": "api@b068eeccbecff93347583944ec4d42bca763b8ce"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "b068eeccbecff93347583944ec4d42bca763b8ce",
+          "source": "api@b068eeccbecff93347583944ec4d42bca763b8ce"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 47589146,
+          "source": "api@b068eeccbecff93347583944ec4d42bca763b8ce"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 5086,
+          "source": "api@b068eeccbecff93347583944ec4d42bca763b8ce"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-12-28T15:43:36.000Z",
+          "source": "api@b068eeccbecff93347583944ec4d42bca763b8ce"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@b068eeccbecff93347583944ec4d42bca763b8ce"
+        }
+      },
+      "relations": [
+        {
+          "source": "unsloth/Qwen4-35B-A3B-GGUF",
+          "target": "Qwen/Qwen4-35B-A3B",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 16790,
+      "collection_status": "ok"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "revision": "15a106ab34b68be0f4198355b9292c4d92fa9a3b",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/15a106ab34b68be0f4198355b9292c4d92fa9a3b",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": "Qwen/Qwen4-35B-A3B",
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "gguf",
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "safetensors",
+            "llama.cpp",
+            "qwen4",
+            "uncensored",
+            "abliteration",
+            "imatrix",
+            "atomic-chat",
+            "image-text-to-text",
+            "base_model:Qwen/Qwen4-35B-A3B",
+            "base_model:quantized:Qwen/Qwen4-35B-A3B",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "15a106ab34b68be0f4198355b9292c4d92fa9a3b",
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 20617713,
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 5258,
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-12-25T14:26:33.000Z",
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@15a106ab34b68be0f4198355b9292c4d92fa9a3b"
+        }
+      },
+      "relations": [
+        {
+          "source": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "target": "Qwen/Qwen4-35B-A3B",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 55441,
+      "collection_status": "ok"
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "revision": "bcecd41730a26cb047d276ed1597d60eeeff0214",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/bcecd41730a26cb047d276ed1597d60eeeff0214",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "en",
+            "zh"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": "unsloth/Qwen4-35B-A3B-GGUF",
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "gguf",
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "llama-cpp",
+            "abliterated",
+            "uncensored",
+            "quantization",
+            "tensor-transplant",
+            "unsloth",
+            "dynamic",
+            "moe",
+            "mixture-of-experts",
+            "qwen4",
+            "long-context",
+            "reasoning",
+            "red-teaming",
+            "lora",
+            "image-text-to-text",
+            "en",
+            "zh",
+            "base_model:unsloth/Qwen4-35B-A3B-GGUF",
+            "base_model:quantized:unsloth/Qwen4-35B-A3B-GGUF",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "bcecd41730a26cb047d276ed1597d60eeeff0214",
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 12236714,
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 2147,
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-12-28T18:38:07.000Z",
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@bcecd41730a26cb047d276ed1597d60eeeff0214"
+        }
+      },
+      "relations": [
+        {
+          "source": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "target": "unsloth/Qwen4-35B-A3B-GGUF",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 46973,
+      "collection_status": "ok"
+    },
+    {
+      "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
+      "revision": "f5d175de2cf7f720d45d6064019a81fcf056e986",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/tree/f5d175de2cf7f720d45d6064019a81fcf056e986",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "other",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": [
+            "Qwen/Qwen3.8-Flash-Next"
+          ],
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@f5d175de2cf7f720d45d6064019a81fcf056e986"
+        },
+        "library_name": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "unsloth",
+            "Qwen",
+            "image-text-to-text",
+            "base_model:Qwen/Qwen3.8-Flash-Next",
+            "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+            "license:other",
+            "endpoints_compatible",
+            "region:us",
+            "conversational"
+          ],
+          "source": "api@f5d175de2cf7f720d45d6064019a81fcf056e986"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "unsloth/Qwen3.8-Flash-Next-GGUF",
+          "source": "api@f5d175de2cf7f720d45d6064019a81fcf056e986"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "f5d175de2cf7f720d45d6064019a81fcf056e986",
+          "source": "api@f5d175de2cf7f720d45d6064019a81fcf056e986"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 9663165,
+          "source": "api@f5d175de2cf7f720d45d6064019a81fcf056e986"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1922,
+          "source": "api@f5d175de2cf7f720d45d6064019a81fcf056e986"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-11-13T10:49:42.000Z",
+          "source": "api@f5d175de2cf7f720d45d6064019a81fcf056e986"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@f5d175de2cf7f720d45d6064019a81fcf056e986"
+        }
+      },
+      "relations": [
+        {
+          "source": "unsloth/Qwen3.8-Flash-Next-GGUF",
+          "target": "Qwen/Qwen3.8-Flash-Next",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 60460,
+      "collection_status": "ok"
+    },
+    {
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "revision": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF/tree/81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "en"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@81a0b3d826fcfb27cdc3a04ee91df94218a451d7"
+        },
+        "library_name": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "uncensored",
+            "abliterated",
+            "qwen4",
+            "moe",
+            "llama.cpp",
+            "image-text-to-text",
+            "en",
+            "base_model:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+            "base_model:quantized:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+            "license:apache-2.0",
+            "endpoints_compatible",
+            "region:us",
+            "imatrix",
+            "conversational"
+          ],
+          "source": "api@81a0b3d826fcfb27cdc3a04ee91df94218a451d7"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Results",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+          "source": "api@81a0b3d826fcfb27cdc3a04ee91df94218a451d7"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "81a0b3d826fcfb27cdc3a04ee91df94218a451d7",
+          "source": "api@81a0b3d826fcfb27cdc3a04ee91df94218a451d7"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 9243974,
+          "source": "api@81a0b3d826fcfb27cdc3a04ee91df94218a451d7"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 739,
+          "source": "api@81a0b3d826fcfb27cdc3a04ee91df94218a451d7"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-12-04T05:33:16.000Z",
+          "source": "api@81a0b3d826fcfb27cdc3a04ee91df94218a451d7"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@81a0b3d826fcfb27cdc3a04ee91df94218a451d7"
+        }
+      },
+      "relations": [
+        {
+          "source": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+          "target": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 4242,
+      "collection_status": "ok"
+    },
+    {
+      "id": "microsoft/Florence-2-base",
+      "revision": "5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/microsoft/Florence-2-base/tree/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "mit",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "transformers",
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "transformers",
+            "pytorch",
+            "safetensors",
+            "florence2",
+            "image-text-to-text",
+            "vision",
+            "custom_code",
+            "arxiv:2311.06242",
+            "license:mit",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Benchmarks",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "microsoft/Florence-2-base",
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 9081453,
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 437,
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2025-08-04T17:36:57.000Z",
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 14805,
+      "collection_status": "ok"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/tree/8078d149286eec7193795413b9e0643da6d11fa1",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": [
+            "thinkingmachines/Inkling-2-Mini"
+          ],
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        "library_name": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "conversational",
+            "image-text-to-text",
+            "moe",
+            "unsloth",
+            "base_model:thinkingmachines/Inkling-2-Mini",
+            "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+            "license:apache-2.0",
+            "endpoints_compatible",
+            "region:us",
+            "imatrix"
+          ],
+          "source": "api@8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "unsloth/Inkling-2-Mini-GGUF",
+          "source": "api@8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "8078d149286eec7193795413b9e0643da6d11fa1",
+          "source": "api@8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 9048094,
+          "source": "api@8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 2329,
+          "source": "api@8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-11-23T16:29:50.000Z",
+          "source": "api@8078d149286eec7193795413b9e0643da6d11fa1"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@8078d149286eec7193795413b9e0643da6d11fa1"
+        }
+      },
+      "relations": [
+        {
+          "source": "unsloth/Inkling-2-Mini-GGUF",
+          "target": "thinkingmachines/Inkling-2-Mini",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 56469,
+      "collection_status": "ok"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "revision": "5b8788d17dd22efd7ba0b78c05ac2d02ce35a121",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/tree/5b8788d17dd22efd7ba0b78c05ac2d02ce35a121",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": "Qwen/Qwen4-35B-A3B",
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "gguf",
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "gsq",
+            "rco",
+            "quantization",
+            "mixed-precision",
+            "ist-daslab",
+            "moe",
+            "qwen4",
+            "image-text-to-text",
+            "arxiv:2604.18556",
+            "arxiv:2605.00649",
+            "base_model:Qwen/Qwen4-35B-A3B",
+            "base_model:quantized:Qwen/Qwen4-35B-A3B",
+            "license:apache-2.0",
+            "region:us"
+          ],
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Results",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "5b8788d17dd22efd7ba0b78c05ac2d02ce35a121",
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 7902232,
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 2935,
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-12-22T13:31:42.000Z",
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@5b8788d17dd22efd7ba0b78c05ac2d02ce35a121"
+        }
+      },
+      "relations": [
+        {
+          "source": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "target": "Qwen/Qwen4-35B-A3B",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 23514,
+      "collection_status": "ok"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+      "revision": "c3e6af47c7b11706ce9e81bf93044468c696c2aa",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF/tree/c3e6af47c7b11706ce9e81bf93044468c696c2aa",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": "Qwen/Qwen3.8-Flash-Next",
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "gguf",
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "gsq",
+            "rco",
+            "quantization",
+            "mixed-precision",
+            "ist-daslab",
+            "moe",
+            "multimodal",
+            "vision",
+            "image-text-to-text",
+            "arxiv:2604.18556",
+            "arxiv:2605.00649",
+            "base_model:Qwen/Qwen3.8-Flash-Next",
+            "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+            "license:apache-2.0",
+            "endpoints_compatible",
+            "region:us",
+            "imatrix",
+            "conversational"
+          ],
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Results",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "c3e6af47c7b11706ce9e81bf93044468c696c2aa",
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 7892526,
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1294,
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-12-22T13:31:42.000Z",
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@c3e6af47c7b11706ce9e81bf93044468c696c2aa"
+        }
+      },
+      "relations": [
+        {
+          "source": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+          "target": "Qwen/Qwen3.8-Flash-Next",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 15885,
+      "collection_status": "ok"
+    },
+    {
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "revision": "84855a7747bf49911a06f27a81c275270bfaa2cb",
+      "stratum": "image-text-to-text",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF/tree/84855a7747bf49911a06f27a81c275270bfaa2cb",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": "thinkingmachines/Inkling-2-Mini",
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "image-text-to-text",
+          "source": "api@84855a7747bf49911a06f27a81c275270bfaa2cb"
+        },
+        "library_name": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "gguf",
+            "llama.cpp",
+            "inkling2",
+            "uncensored",
+            "lora",
+            "image-text-to-text",
+            "base_model:thinkingmachines/Inkling-2-Mini",
+            "base_model:adapter:thinkingmachines/Inkling-2-Mini",
+            "license:apache-2.0",
+            "endpoints_compatible",
+            "region:us",
+            "imatrix",
+            "conversational"
+          ],
+          "source": "api@84855a7747bf49911a06f27a81c275270bfaa2cb"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+          "source": "api@84855a7747bf49911a06f27a81c275270bfaa2cb"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "84855a7747bf49911a06f27a81c275270bfaa2cb",
+          "source": "api@84855a7747bf49911a06f27a81c275270bfaa2cb"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 6634146,
+          "source": "api@84855a7747bf49911a06f27a81c275270bfaa2cb"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1430,
+          "source": "api@84855a7747bf49911a06f27a81c275270bfaa2cb"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-12-25T13:10:40.000Z",
+          "source": "api@84855a7747bf49911a06f27a81c275270bfaa2cb"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@84855a7747bf49911a06f27a81c275270bfaa2cb"
+        }
+      },
+      "relations": [
+        {
+          "source": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+          "target": "thinkingmachines/Inkling-2-Mini",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 12176,
+      "collection_status": "ok"
+    },
+    {
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": "en",
+          "source": "api"
+        },
+        "base_model": {
+          "status": "declared",
+          "value": [
+            "nreimers/MiniLM-L6-H384-uncased"
+          ],
+          "source": "api"
+        },
+        "datasets": {
+          "status": "declared",
+          "value": [
+            "s2orc",
+            "flax-sentence-embeddings/stackexchange_xml",
+            "ms_marco",
+            "gooaq",
+            "yahoo_answers_topics",
+            "code_search_net",
+            "search_qa",
+            "eli5",
+            "snli",
+            "multi_nli",
+            "wikihow",
+            "natural_questions",
+            "trivia_qa",
+            "embedding-data/sentence-compression",
+            "embedding-data/flickr30k-captions",
+            "embedding-data/altlex",
+            "embedding-data/simple-wiki",
+            "embedding-data/QQP",
+            "embedding-data/SPECTER",
+            "embedding-data/PAQ_pairs",
+            "embedding-data/WikiAnswers"
+          ],
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "pytorch",
+            "tf",
+            "rust",
+            "onnx",
+            "safetensors",
+            "openvino",
+            "bert",
+            "feature-extraction",
+            "sentence-similarity",
+            "transformers",
+            "en",
+            "dataset:s2orc",
+            "dataset:flax-sentence-embeddings/stackexchange_xml",
+            "dataset:ms_marco",
+            "dataset:gooaq",
+            "dataset:yahoo_answers_topics",
+            "dataset:code_search_net",
+            "dataset:search_qa",
+            "dataset:eli5",
+            "dataset:snli",
+            "dataset:multi_nli",
+            "dataset:wikihow",
+            "dataset:natural_questions",
+            "dataset:trivia_qa",
+            "dataset:embedding-data/sentence-compression",
+            "dataset:embedding-data/flickr30k-captions",
+            "dataset:embedding-data/altlex",
+            "dataset:embedding-data/simple-wiki",
+            "dataset:embedding-data/QQP",
+            "dataset:embedding-data/SPECTER",
+            "dataset:embedding-data/PAQ_pairs",
+            "dataset:embedding-data/WikiAnswers",
+            "arxiv:1904.06472",
+            "arxiv:2102.07033",
+            "arxiv:2104.08727",
+            "arxiv:1704.05179",
+            "arxiv:1810.09305",
+            "base_model:nreimers/MiniLM-L6-H384-uncased",
+            "base_model:quantized:nreimers/MiniLM-L6-H384-uncased",
+            "license:apache-2.0",
+            "eval-results",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "deploy:sagemaker",
+            "deploy:azure",
+            "region:us"
+          ],
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "declared",
+          "value": "Training data",
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "sentence-transformers/all-MiniLM-L6-v2",
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 133187784,
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 6002,
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-06-01T06:29:13.000Z",
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+        }
+      },
+      "relations": [
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "nreimers/MiniLM-L6-H384-uncased",
+          "type": "base_model",
+          "evidence": "api.cardData.base_model"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "s2orc",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "flax-sentence-embeddings/stackexchange_xml",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "ms_marco",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "gooaq",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "yahoo_answers_topics",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "code_search_net",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "search_qa",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "eli5",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "snli",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "multi_nli",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "wikihow",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "natural_questions",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "trivia_qa",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "embedding-data/sentence-compression",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "embedding-data/flickr30k-captions",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "embedding-data/altlex",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "embedding-data/simple-wiki",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "embedding-data/QQP",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "embedding-data/SPECTER",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "embedding-data/PAQ_pairs",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-MiniLM-L6-v2",
+          "target": "embedding-data/WikiAnswers",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 10502,
+      "collection_status": "ok"
+    },
+    {
+      "id": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "mit",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "pytorch",
+            "onnx",
+            "xlm-roberta",
+            "feature-extraction",
+            "sentence-similarity",
+            "arxiv:2402.03216",
+            "arxiv:2004.04906",
+            "arxiv:2106.14807",
+            "arxiv:2107.05720",
+            "arxiv:2004.12832",
+            "license:mit",
+            "eval-results",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "deploy:sagemaker",
+            "region:us"
+          ],
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Evaluation",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "BAAI/bge-m3",
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "5617a9f61b028005a4858fdac845db406aefb181",
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 25609105,
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 3725,
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2024-07-03T14:50:10.000Z",
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@5617a9f61b028005a4858fdac845db406aefb181"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 15822,
+      "collection_status": "ok"
+    },
+    {
+      "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "multilingual",
+            "ar",
+            "bg",
+            "ca",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "fa",
+            "fi",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "hu",
+            "hy",
+            "id",
+            "it",
+            "ja",
+            "ka",
+            "ko",
+            "ku",
+            "lt",
+            "lv",
+            "mk",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "nb",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sq",
+            "sr",
+            "sv",
+            "th",
+            "tr",
+            "uk",
+            "ur",
+            "vi"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "pytorch",
+            "tf",
+            "onnx",
+            "safetensors",
+            "openvino",
+            "bert",
+            "feature-extraction",
+            "sentence-similarity",
+            "transformers",
+            "multilingual",
+            "ar",
+            "bg",
+            "ca",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "fa",
+            "fi",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "hu",
+            "hy",
+            "id",
+            "it",
+            "ja",
+            "ka",
+            "ko",
+            "ku",
+            "lt",
+            "lv",
+            "mk",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "nb",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sq",
+            "sr",
+            "sv",
+            "th",
+            "tr",
+            "uk",
+            "ur",
+            "vi",
+            "arxiv:1908.10084",
+            "license:apache-2.0",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "deploy:sagemaker",
+            "region:us"
+          ],
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 22418361,
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1413,
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-01-28T10:02:26.000Z",
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 3888,
+      "collection_status": "ok"
+    },
+    {
+      "id": "Alibaba-NLP/gte-multilingual-base",
+      "revision": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/Alibaba-NLP/gte-multilingual-base/tree/6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "af",
+            "ar",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "ca",
+            "ceb",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "ht",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jv",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "ky",
+            "lo",
+            "lt",
+            "lv",
+            "mk",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "no",
+            "pa",
+            "pl",
+            "pt",
+            "qu",
+            "ro",
+            "ru",
+            "si",
+            "sk",
+            "sl",
+            "so",
+            "sq",
+            "sr",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "uk",
+            "ur",
+            "vi",
+            "yo",
+            "zh"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "safetensors",
+            "gte",
+            "feature-extraction",
+            "mteb",
+            "transformers",
+            "multilingual",
+            "sentence-similarity",
+            "text-embeddings-inference",
+            "af",
+            "ar",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "ca",
+            "ceb",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "ht",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jv",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "ky",
+            "lo",
+            "lt",
+            "lv",
+            "mk",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "no",
+            "pa",
+            "pl",
+            "pt",
+            "qu",
+            "ro",
+            "ru",
+            "si",
+            "sk",
+            "sl",
+            "so",
+            "sq",
+            "sr",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "uk",
+            "ur",
+            "vi",
+            "yo",
+            "zh",
+            "arxiv:2407.19669",
+            "arxiv:2210.09984",
+            "arxiv:2402.03216",
+            "arxiv:2007.15207",
+            "arxiv:2104.08663",
+            "arxiv:2402.07440",
+            "license:apache-2.0",
+            "model-index",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "declared",
+          "value": "Evaluation",
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "Alibaba-NLP/gte-multilingual-base",
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 17010503,
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 397,
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-11-21T09:29:11.000Z",
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@6dde5e2ebcac02a5459a3cf310346901fa1dc8ff"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 125022,
+      "collection_status": "ok"
+    },
+    {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/tree/e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": "en",
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "declared",
+          "value": [
+            "s2orc",
+            "flax-sentence-embeddings/stackexchange_xml",
+            "ms_marco",
+            "gooaq",
+            "yahoo_answers_topics",
+            "code_search_net",
+            "search_qa",
+            "eli5",
+            "snli",
+            "multi_nli",
+            "wikihow",
+            "natural_questions",
+            "trivia_qa",
+            "embedding-data/sentence-compression",
+            "embedding-data/flickr30k-captions",
+            "embedding-data/altlex",
+            "embedding-data/simple-wiki",
+            "embedding-data/QQP",
+            "embedding-data/SPECTER",
+            "embedding-data/PAQ_pairs",
+            "embedding-data/WikiAnswers"
+          ],
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "pytorch",
+            "onnx",
+            "safetensors",
+            "openvino",
+            "mpnet",
+            "fill-mask",
+            "feature-extraction",
+            "sentence-similarity",
+            "transformers",
+            "text-embeddings-inference",
+            "en",
+            "dataset:s2orc",
+            "dataset:flax-sentence-embeddings/stackexchange_xml",
+            "dataset:ms_marco",
+            "dataset:gooaq",
+            "dataset:yahoo_answers_topics",
+            "dataset:code_search_net",
+            "dataset:search_qa",
+            "dataset:eli5",
+            "dataset:snli",
+            "dataset:multi_nli",
+            "dataset:wikihow",
+            "dataset:natural_questions",
+            "dataset:trivia_qa",
+            "dataset:embedding-data/sentence-compression",
+            "dataset:embedding-data/flickr30k-captions",
+            "dataset:embedding-data/altlex",
+            "dataset:embedding-data/simple-wiki",
+            "dataset:embedding-data/QQP",
+            "dataset:embedding-data/SPECTER",
+            "dataset:embedding-data/PAQ_pairs",
+            "dataset:embedding-data/WikiAnswers",
+            "arxiv:1904.06472",
+            "arxiv:2102.07033",
+            "arxiv:2104.08727",
+            "arxiv:1704.05179",
+            "arxiv:1810.09305",
+            "license:apache-2.0",
+            "eval-results",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "declared",
+          "value": "Training data",
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "sentence-transformers/all-mpnet-base-v2",
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 14048130,
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 1336,
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2025-08-19T10:14:25.000Z",
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@e8c3b32edf5434bc2275fc9bab85f82640a19130"
+        }
+      },
+      "relations": [
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "s2orc",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "flax-sentence-embeddings/stackexchange_xml",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "ms_marco",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "gooaq",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "yahoo_answers_topics",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "code_search_net",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "search_qa",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "eli5",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "snli",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "multi_nli",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "wikihow",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "natural_questions",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "trivia_qa",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "embedding-data/sentence-compression",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "embedding-data/flickr30k-captions",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "embedding-data/altlex",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "embedding-data/simple-wiki",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "embedding-data/QQP",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "embedding-data/SPECTER",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "embedding-data/PAQ_pairs",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        },
+        {
+          "source": "sentence-transformers/all-mpnet-base-v2",
+          "target": "embedding-data/WikiAnswers",
+          "type": "datasets",
+          "evidence": "api.cardData.datasets"
+        }
+      ],
+      "conflicts": [],
+      "readme_bytes": 11612,
+      "collection_status": "ok"
+    },
+    {
+      "id": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "mit",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "multilingual",
+            "af",
+            "am",
+            "ar",
+            "as",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "br",
+            "bs",
+            "ca",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "eo",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fr",
+            "fy",
+            "ga",
+            "gd",
+            "gl",
+            "gu",
+            "ha",
+            "he",
+            "hi",
+            "hr",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jv",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "ku",
+            "ky",
+            "la",
+            "lo",
+            "lt",
+            "lv",
+            "mg",
+            "mk",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "no",
+            "om",
+            "or",
+            "pa",
+            "pl",
+            "ps",
+            "pt",
+            "ro",
+            "ru",
+            "sa",
+            "sd",
+            "si",
+            "sk",
+            "sl",
+            "so",
+            "sq",
+            "sr",
+            "su",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "ug",
+            "uk",
+            "ur",
+            "uz",
+            "vi",
+            "xh",
+            "yi",
+            "zh"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "pytorch",
+            "onnx",
+            "safetensors",
+            "openvino",
+            "bert",
+            "mteb",
+            "Sentence Transformers",
+            "sentence-similarity",
+            "multilingual",
+            "af",
+            "am",
+            "ar",
+            "as",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "br",
+            "bs",
+            "ca",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "eo",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fr",
+            "fy",
+            "ga",
+            "gd",
+            "gl",
+            "gu",
+            "ha",
+            "he",
+            "hi",
+            "hr",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jv",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "ku",
+            "ky",
+            "la",
+            "lo",
+            "lt",
+            "lv",
+            "mg",
+            "mk",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "no",
+            "om",
+            "or",
+            "pa",
+            "pl",
+            "ps",
+            "pt",
+            "ro",
+            "ru",
+            "sa",
+            "sd",
+            "si",
+            "sk",
+            "sl",
+            "so",
+            "sq",
+            "sr",
+            "su",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "ug",
+            "uk",
+            "ur",
+            "uz",
+            "vi",
+            "xh",
+            "yi",
+            "zh",
+            "arxiv:2402.05672",
+            "arxiv:2108.08787",
+            "arxiv:2104.08663",
+            "arxiv:2210.07316",
+            "license:mit",
+            "model-index",
+            "eval-results",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "declared",
+          "value": "Limitations",
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "intfloat/multilingual-e5-small",
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 9963860,
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 455,
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-04-02T02:16:05.000Z",
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 497538,
+      "collection_status": "ok"
+    },
+    {
+      "id": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-mpnet-base-v2/tree/4328cf26390c98c5e3c738b4460a05b95f4911f5",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "multilingual",
+            "ar",
+            "bg",
+            "ca",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "fa",
+            "fi",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "hu",
+            "hy",
+            "id",
+            "it",
+            "ja",
+            "ka",
+            "ko",
+            "ku",
+            "lt",
+            "lv",
+            "mk",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "nb",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sq",
+            "sr",
+            "sv",
+            "th",
+            "tr",
+            "uk",
+            "ur",
+            "vi"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "pytorch",
+            "tf",
+            "onnx",
+            "safetensors",
+            "openvino",
+            "xlm-roberta",
+            "feature-extraction",
+            "sentence-similarity",
+            "transformers",
+            "text-embeddings-inference",
+            "multilingual",
+            "ar",
+            "bg",
+            "ca",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "fa",
+            "fi",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "hu",
+            "hy",
+            "id",
+            "it",
+            "ja",
+            "ka",
+            "ko",
+            "ku",
+            "lt",
+            "lv",
+            "mk",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "nb",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sq",
+            "sr",
+            "sv",
+            "th",
+            "tr",
+            "uk",
+            "ur",
+            "vi",
+            "arxiv:1908.10084",
+            "license:apache-2.0",
+            "eval-results",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 8693670,
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 504,
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2025-08-19T10:29:38.000Z",
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@4328cf26390c98c5e3c738b4460a05b95f4911f5"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 5122,
+      "collection_status": "ok"
+    },
+    {
+      "id": "nomic-ai/nomic-embed-text-v1.5",
+      "revision": "e9b6763023c676ca8431644204f50c2b100d9aab",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/tree/e9b6763023c676ca8431644204f50c2b100d9aab",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "en"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "onnx",
+            "safetensors",
+            "nomic_bert",
+            "feature-extraction",
+            "sentence-similarity",
+            "mteb",
+            "transformers",
+            "transformers.js",
+            "custom_code",
+            "en",
+            "arxiv:2402.01613",
+            "arxiv:2205.13147",
+            "license:apache-2.0",
+            "model-index",
+            "eval-results",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "region:us"
+          ],
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "nomic-ai/nomic-embed-text-v1.5",
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "e9b6763023c676ca8431644204f50c2b100d9aab",
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 8317816,
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 936,
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-04-07T14:17:02.000Z",
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@e9b6763023c676ca8431644204f50c2b100d9aab"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 71843,
+      "collection_status": "ok"
+    },
+    {
+      "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
+      "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0/tree/ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "apache-2.0",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "af",
+            "ar",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "ca",
+            "ceb",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "ht",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jv",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "ky",
+            "lo",
+            "lt",
+            "lv",
+            "mk",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "pa",
+            "pl",
+            "pt",
+            "qu",
+            "ro",
+            "ru",
+            "si",
+            "sk",
+            "sl",
+            "so",
+            "sq",
+            "sr",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "uk",
+            "ur",
+            "vi",
+            "yo",
+            "zh"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "onnx",
+            "safetensors",
+            "xlm-roberta",
+            "feature-extraction",
+            "sentence-similarity",
+            "mteb",
+            "arctic",
+            "snowflake-arctic-embed",
+            "transformers.js",
+            "af",
+            "ar",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "ca",
+            "ceb",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fr",
+            "gl",
+            "gu",
+            "he",
+            "hi",
+            "hr",
+            "ht",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jv",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "ky",
+            "lo",
+            "lt",
+            "lv",
+            "mk",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "pa",
+            "pl",
+            "pt",
+            "qu",
+            "ro",
+            "ru",
+            "si",
+            "sk",
+            "sl",
+            "so",
+            "sq",
+            "sr",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "uk",
+            "ur",
+            "vi",
+            "yo",
+            "zh",
+            "arxiv:2412.04506",
+            "license:apache-2.0",
+            "model-index",
+            "eval-results",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "deploy:azure",
+            "region:us"
+          ],
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "Snowflake/snowflake-arctic-embed-l-v2.0",
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 6522489,
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 267,
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2025-07-28T14:00:58.000Z",
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@ac6544c8a46e00af67e330e85a9028c66b8cfd9a"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 250951,
+      "collection_status": "ok"
+    },
+    {
+      "id": "intfloat/multilingual-e5-base",
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "stratum": "sentence-similarity",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-base/tree/d128750597153bb5987e10b1c3493a34e5a4502a",
+      "fields": {
+        "license": {
+          "status": "declared",
+          "value": "mit",
+          "source": "api.cardData.license"
+        },
+        "language": {
+          "status": "declared",
+          "value": [
+            "multilingual",
+            "af",
+            "am",
+            "ar",
+            "as",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "br",
+            "bs",
+            "ca",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "eo",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fr",
+            "fy",
+            "ga",
+            "gd",
+            "gl",
+            "gu",
+            "ha",
+            "he",
+            "hi",
+            "hr",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jv",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "ku",
+            "ky",
+            "la",
+            "lo",
+            "lt",
+            "lv",
+            "mg",
+            "mk",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "no",
+            "om",
+            "or",
+            "pa",
+            "pl",
+            "ps",
+            "pt",
+            "ro",
+            "ru",
+            "sa",
+            "sd",
+            "si",
+            "sk",
+            "sl",
+            "so",
+            "sq",
+            "sr",
+            "su",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "ug",
+            "uk",
+            "ur",
+            "uz",
+            "vi",
+            "xh",
+            "yi",
+            "zh"
+          ],
+          "source": "api"
+        },
+        "base_model": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "datasets": {
+          "status": "not_declared",
+          "value": null,
+          "source": "api"
+        },
+        "pipeline_tag": {
+          "status": "declared",
+          "value": "sentence-similarity",
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        },
+        "library_name": {
+          "status": "declared",
+          "value": "sentence-transformers",
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        },
+        "tags": {
+          "status": "declared",
+          "value": [
+            "sentence-transformers",
+            "pytorch",
+            "onnx",
+            "safetensors",
+            "openvino",
+            "xlm-roberta",
+            "mteb",
+            "Sentence Transformers",
+            "sentence-similarity",
+            "multilingual",
+            "af",
+            "am",
+            "ar",
+            "as",
+            "az",
+            "be",
+            "bg",
+            "bn",
+            "br",
+            "bs",
+            "ca",
+            "cs",
+            "cy",
+            "da",
+            "de",
+            "el",
+            "en",
+            "eo",
+            "es",
+            "et",
+            "eu",
+            "fa",
+            "fi",
+            "fr",
+            "fy",
+            "ga",
+            "gd",
+            "gl",
+            "gu",
+            "ha",
+            "he",
+            "hi",
+            "hr",
+            "hu",
+            "hy",
+            "id",
+            "is",
+            "it",
+            "ja",
+            "jv",
+            "ka",
+            "kk",
+            "km",
+            "kn",
+            "ko",
+            "ku",
+            "ky",
+            "la",
+            "lo",
+            "lt",
+            "lv",
+            "mg",
+            "mk",
+            "ml",
+            "mn",
+            "mr",
+            "ms",
+            "my",
+            "ne",
+            "nl",
+            "no",
+            "om",
+            "or",
+            "pa",
+            "pl",
+            "ps",
+            "pt",
+            "ro",
+            "ru",
+            "sa",
+            "sd",
+            "si",
+            "sk",
+            "sl",
+            "so",
+            "sq",
+            "sr",
+            "su",
+            "sv",
+            "sw",
+            "ta",
+            "te",
+            "th",
+            "tl",
+            "tr",
+            "ug",
+            "uk",
+            "ur",
+            "uz",
+            "vi",
+            "xh",
+            "yi",
+            "zh",
+            "arxiv:2402.05672",
+            "arxiv:2108.08787",
+            "arxiv:2104.08663",
+            "arxiv:2210.07316",
+            "license:mit",
+            "model-index",
+            "eval-results",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "deploy:sagemaker",
+            "region:us"
+          ],
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        },
+        "intended_use": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "limitations": {
+          "status": "declared",
+          "value": "Limitations",
+          "source": "README.md@pinned-revision"
+        },
+        "training_data": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "evaluation": {
+          "status": "not_declared",
+          "value": null,
+          "source": "README.md@pinned-revision"
+        },
+        "id": {
+          "status": "declared",
+          "value": "intfloat/multilingual-e5-base",
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        },
+        "sha": {
+          "status": "declared",
+          "value": "d128750597153bb5987e10b1c3493a34e5a4502a",
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        },
+        "downloads": {
+          "status": "declared",
+          "value": 4821883,
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        },
+        "likes": {
+          "status": "declared",
+          "value": 410,
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        },
+        "lastModified": {
+          "status": "declared",
+          "value": "2026-04-02T02:13:31.000Z",
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        },
+        "gated": {
+          "status": "declared",
+          "value": false,
+          "source": "api@d128750597153bb5987e10b1c3493a34e5a4502a"
+        }
+      },
+      "relations": [],
+      "conflicts": [],
+      "readme_bytes": 179345,
+      "collection_status": "ok"
+    }
+  ],
+  "method_note": "Metadata and README only. No weight files downloaded; no remote code executed. Missing fields are unknown, not evidence of insecurity. License values are reported verbatim without legal interpretation."
+}
